@@ -1,2 +1,7 @@
-# demo-a-b-c-construcciones-planos-reformas
-Demo web para A B C Construcciones Planos-reformas — diseñada por eterlab.
+# A B C Construcciones Planos-reformas
+
+Sitio web demo diseñado por [eterlab.](https://eterlab.co)
+
+## Editar
+
+Modificá `index.html` para personalizar el sitio.
